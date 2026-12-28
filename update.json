@@ -1,0 +1,6 @@
+{
+  "version": "1.0.22",
+  "notes": "半自动更新：发现新版本时可一键把新版压缩包下载到浏览器下载目录，下载完成会弹通知，侧边栏与 popup 都会给出解压覆盖步骤，也可在文件夹中显示压缩包。仍不会自动改写你的文件。",
+  "url": "https://github.com/damq11/dq",
+  "zip": "https://damq11.github.io/dq/DQ-Update-v1.0.22.zip"
+}
